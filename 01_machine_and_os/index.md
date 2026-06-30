@@ -17,11 +17,11 @@ Table of contents for the first rung. This is **coverage/order, not a depth spec
    - pipes `|`
    - redirection `>` `>>`
    - Unix philosophy: small tools composed
-5. **Processes**
+5. **Processes** — 📄 [Processes: what's running, and how to control it](./sections/05_processes.md)
    - what a process is
    - `ps` / `htop`
    - `kill`, foreground/background, `&`
-6. **Environment & PATH**
+6. **Environment & PATH** — 📄 [Environment & PATH: how the shell carries config and finds commands](./sections/06_environment_and_path.md)
    - env vars
    - `PATH` — how the shell finds a command (ties to `/usr/bin` + package managers)
 7. **Getting help (self-sufficiency)**
