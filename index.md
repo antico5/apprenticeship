@@ -78,7 +78,7 @@ The horizontal foundation (OS → editor → language → frameworks → practic
 
 Each maps to a tower layer; section files hold the per-rung table of contents.
 
-- [01 — Machine & OS](./01_machine_and_os/index.md) — ToC drafted ✅
+- [01 — Machine & OS](./01_machine_and_os/index.md) — ToC + all section docs drafted ✅
 - *02 — Editor & Text* — not yet drafted
 - *03 — The Web's Materials (HTML/CSS)* — not yet drafted
 - *04 — The Language (JS → TS)* — not yet drafted

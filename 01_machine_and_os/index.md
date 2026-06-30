@@ -24,21 +24,21 @@ Table of contents for the first rung. This is **coverage/order, not a depth spec
 6. **Environment & PATH** — 📄 [Environment & PATH: how the shell carries config and finds commands](./sections/06_environment_and_path.md)
    - env vars
    - `PATH` — how the shell finds a command (ties to `/usr/bin` + package managers)
-7. **Getting help (self-sufficiency)**
+7. **Getting help (self-sufficiency)** — 📄 [Getting help: man, --help, tldr, and the ask-good-questions discipline](./sections/07_getting_help.md)
    - `man`, `--help`, `tldr`
    - "try these before asking me"
-8. **Inspecting & searching**
+8. **Inspecting & searching** — 📄 [Inspecting & searching: cat/less, grep, find](./sections/08_inspecting_and_searching.md)
    - `cat` / `less`
    - `grep`
    - `find`
-9. **Packages & package managers**
+9. **Packages & package managers** — 📄 [Packages & package managers: apt, repositories, and the npm payoff](./sections/09_packages.md)
    - the *concept*: curated remote source + dependency resolution (same idea as `npm` later)
    - `apt`: update / upgrade / install / remove
    - repositories; `apt` vs `snap`
-10. **Build (rung artifact)**
+10. **Build (rung artifact)** — 📄 [Build: your first bash script + customizing .bashrc (Layer 1 capstone)](./sections/10_build_bash_script.md)
     - a bash script (shebang, `chmod +x`, run it) that automates a small chore
     - customize `.bashrc` (aliases, prompt) — make the machine *his*
-11. **Threads switched on now**
+11. **Threads switched on now** — 📄 [Threads: git identity, terminal habit, English, ask-good-questions](./sections/11_threads.md)
     - git identity (install + configure)
     - terminal habit
     - English (man pages)
