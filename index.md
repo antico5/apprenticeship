@@ -80,11 +80,11 @@ Each maps to a tower layer; section files hold the per-rung table of contents.
 
 - [01 — Machine & OS](./01_machine_and_os/index.md) — ToC + all section docs drafted ✅
 - *02 — Editor & Text* — not yet drafted
-- *03 — The Web's Materials (HTML/CSS)* — not yet drafted
+- [03 — The Web's Materials (HTML & CSS)](./03_html_and_css/index.md) — full tree drafted ✅ (10 chapters, 59 lessons, ~138k words; adversarially reviewed to convergence)
 - *04 — The Language (JS → TS)* — not yet drafted
 - *05 — Frameworks & Tools (React/Next + Postgres/Drizzle, interleaved)* — not yet drafted
 - *06 — Professional Practices* — not yet drafted
 
 ## Status
 
-Form agreed. Phase 1 (Machine & OS) ToC drafted. Remaining sections and per-rung depth/builds/checkpoints are filled in ad-hoc as we go.
+Form agreed. **Layer 1 (Machine & OS)** and **Layer 3 (HTML & CSS)** are fully drafted. Remaining layers (02 Editor & Text, 04 Language, 05 Frameworks & Tools, 06 Professional Practices) and per-rung depth/builds/checkpoints are filled in ad-hoc as we go.
